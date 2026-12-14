@@ -139,7 +139,7 @@ netstat -ano | findstr :80
 
 ## ปัญหาที่ 4 งานหายเพราะไม่มีประวัติ
 
-- **ลิงก์ Repository:** [https://github.com/ใส](https://github.com/ใส)่ชื่อผู้ใช้ของคุณ/itm231-lab01
+- **ลิงก์ Repository:** [https://github.com/thanapaj68-lgtm/itm231-lab01-main.git/itm231-lab01
 - **จำนวน commit:** 2 (หรือตามจำนวนจริงที่ขึ้นในหน้าจอ)
 
 ผลจาก `git log --oneline`:
@@ -184,7 +184,7 @@ echo "<p>สินค้าแนะนำ: " . $featured . " ราคา " . n
 ```
 ### 5.3 ผลลัพธ์
 
-![หน้า shop.php ที่แสดงผลถูกต้อง](images/p5-shop.png)
+![หน้า shop.php ที่แสดงผลถูกต้อง](Mj.png)
 
 - [x ] View page source แล้วไม่พบโค้ด PHP
 - [x ] commit และ push shop.php ขึ้น Repository แล้ว
